@@ -1,6 +1,6 @@
 {
   "name": "soft-ui-dashboard",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Freebie Dashboard for Bootstrap 5",
   "main": "pages/dashboard.html",
   "directories": {
@@ -8,7 +8,7 @@
   },
   "scripts": {
     "open-app": "gulp open-app",
-    "start": "npm run open-app",
+    "start": "node init && npm run open-app",
     "test": "echo \"Error: no test specified\" && exit 1",
     "watch": "gulp-watch"
   },
